@@ -26,7 +26,7 @@
     },
     "LITE": {
       "prev_close": 550.74,
-      "alerted": false
+      "alerted": true
     },
     "COHR": {
       "prev_close": 242.64,
