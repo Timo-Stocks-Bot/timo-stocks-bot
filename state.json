@@ -17,7 +17,7 @@
       "alerted": false
     },
     "SMHN.DE": {
-      "prev_close": 44.74,
+      "prev_close": 45.9,
       "alerted": false
     },
     "NBIS": {
@@ -45,7 +45,7 @@
       "alerted": false
     },
     "^GDAXI": {
-      "prev_close": 25373.7,
+      "prev_close": 25558.8,
       "alerted": false
     },
     "AAPL": {
@@ -73,11 +73,11 @@
       "alerted": false
     },
     "STR.VI": {
-      "prev_close": 107.0,
+      "prev_close": 109.8,
       "alerted": false
     },
     "ALV.DE": {
-      "prev_close": 466.8,
+      "prev_close": 465.6,
       "alerted": false
     }
   }
