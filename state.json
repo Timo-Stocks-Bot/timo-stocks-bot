@@ -10,7 +10,7 @@
     },
     "SOL-USD": {
       "prev_close": 70.44232,
-      "alerted": false
+      "alerted": true
     },
     "NVDA": {
       "prev_close": 156.42,
