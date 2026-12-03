@@ -45,7 +45,7 @@
       "alerted": false
     },
     "^GDAXI": {
-      "prev_close": 25558.8,
+      "prev_close": 25801.24,
       "alerted": false
     },
     "AAPL": {
@@ -73,11 +73,11 @@
       "alerted": false
     },
     "STR.VI": {
-      "prev_close": 109.8,
+      "prev_close": 110.4,
       "alerted": false
     },
     "ALV.DE": {
-      "prev_close": 465.6,
+      "prev_close": 470.0,
       "alerted": false
     }
   }
