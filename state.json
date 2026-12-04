@@ -6,7 +6,7 @@
     },
     "BTC-USD": {
       "prev_close": 52761.32,
-      "alerted": false
+      "alerted": true
     },
     "SOL-USD": {
       "prev_close": 68.78567,
@@ -54,7 +54,7 @@
     },
     "MSFT": {
       "prev_close": 467.11,
-      "alerted": false
+      "alerted": true
     },
     "GOOGL": {
       "prev_close": 291.71,
