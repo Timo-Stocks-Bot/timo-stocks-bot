@@ -54,7 +54,7 @@
     },
     "MSFT": {
       "prev_close": 476.88,
-      "alerted": false
+      "alerted": true
     },
     "GOOGL": {
       "prev_close": 284.55,
