@@ -6,7 +6,7 @@
     },
     "BTC-USD": {
       "prev_close": 47294.383,
-      "alerted": false
+      "alerted": true
     },
     "SOL-USD": {
       "prev_close": 59.65107,
@@ -29,7 +29,7 @@
       "alerted": false
     },
     "COHR": {
-      "prev_close": 230.48,
+      "prev_close": 230.5,
       "alerted": false
     },
     "REKR": {
