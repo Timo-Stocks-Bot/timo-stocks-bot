@@ -22,7 +22,7 @@
     },
     "NBIS": {
       "prev_close": 92.535,
-      "alerted": false
+      "alerted": true
     },
     "LITE": {
       "prev_close": 557.22,
@@ -30,7 +30,7 @@
     },
     "COHR": {
       "prev_close": 230.5,
-      "alerted": false
+      "alerted": true
     },
     "REKR": {
       "prev_close": 0.1895,
