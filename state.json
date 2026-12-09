@@ -70,7 +70,7 @@
     },
     "TSLA": {
       "prev_close": 364.7,
-      "alerted": false
+      "alerted": true
     },
     "STR.VI": {
       "prev_close": 110.8,
