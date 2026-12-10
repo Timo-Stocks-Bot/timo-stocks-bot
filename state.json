@@ -26,7 +26,7 @@
     },
     "LITE": {
       "prev_close": 582.62,
-      "alerted": false
+      "alerted": true
     },
     "COHR": {
       "prev_close": 240.76,
@@ -42,7 +42,7 @@
     },
     "^IXIC": {
       "prev_close": 24063.383,
-      "alerted": false
+      "alerted": true
     },
     "^GDAXI": {
       "prev_close": 25975.26,
