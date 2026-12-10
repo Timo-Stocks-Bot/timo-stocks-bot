@@ -6,7 +6,7 @@
     },
     "BTC-USD": {
       "prev_close": 50426.25,
-      "alerted": false
+      "alerted": true
     },
     "SOL-USD": {
       "prev_close": 62.383804,
@@ -22,7 +22,7 @@
     },
     "NBIS": {
       "prev_close": 100.11,
-      "alerted": false
+      "alerted": true
     },
     "LITE": {
       "prev_close": 582.62,
