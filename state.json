@@ -58,7 +58,7 @@
     },
     "GOOGL": {
       "prev_close": 282.54,
-      "alerted": false
+      "alerted": true
     },
     "AMZN": {
       "prev_close": 257.55,
