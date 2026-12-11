@@ -22,7 +22,7 @@
     },
     "NBIS": {
       "prev_close": 90.23,
-      "alerted": false
+      "alerted": true
     },
     "LITE": {
       "prev_close": 552.6,
