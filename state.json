@@ -5,11 +5,11 @@
       "alerted": false
     },
     "BTC-USD": {
-      "prev_close": 50426.25,
-      "alerted": true
+      "prev_close": 46875.61,
+      "alerted": false
     },
     "SOL-USD": {
-      "prev_close": 62.383804,
+      "prev_close": 57.879406,
       "alerted": false
     },
     "NVDA": {
