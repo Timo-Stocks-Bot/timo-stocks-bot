@@ -30,7 +30,7 @@
     },
     "COHR": {
       "prev_close": 239.19,
-      "alerted": false
+      "alerted": true
     },
     "REKR": {
       "prev_close": 0.191,
