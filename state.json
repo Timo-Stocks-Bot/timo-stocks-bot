@@ -22,15 +22,15 @@
     },
     "NBIS": {
       "prev_close": 84.29,
-      "alerted": false
+      "alerted": true
     },
     "LITE": {
       "prev_close": 574.78,
-      "alerted": false
+      "alerted": true
     },
     "COHR": {
-      "prev_close": 255.81,
-      "alerted": false
+      "prev_close": 255.83,
+      "alerted": true
     },
     "REKR": {
       "prev_close": 0.1916,
@@ -70,7 +70,7 @@
     },
     "TSLA": {
       "prev_close": 349.17,
-      "alerted": false
+      "alerted": true
     },
     "STR.VI": {
       "prev_close": 113.2,
