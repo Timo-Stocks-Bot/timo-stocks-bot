@@ -42,7 +42,7 @@
     },
     "^IXIC": {
       "prev_close": 23448.498,
-      "alerted": false
+      "alerted": true
     },
     "^GDAXI": {
       "prev_close": 24823.37,
@@ -58,7 +58,7 @@
     },
     "GOOGL": {
       "prev_close": 266.0,
-      "alerted": false
+      "alerted": true
     },
     "AMZN": {
       "prev_close": 250.29,
