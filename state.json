@@ -26,10 +26,10 @@
     },
     "LITE": {
       "prev_close": 630.44,
-      "alerted": false
+      "alerted": true
     },
     "COHR": {
-      "prev_close": 258.85,
+      "prev_close": 258.98,
       "alerted": true
     },
     "REKR": {
@@ -66,11 +66,11 @@
     },
     "META": {
       "prev_close": 677.91,
-      "alerted": false
+      "alerted": true
     },
     "TSLA": {
       "prev_close": 363.56,
-      "alerted": false
+      "alerted": true
     },
     "STR.VI": {
       "prev_close": 111.0,
