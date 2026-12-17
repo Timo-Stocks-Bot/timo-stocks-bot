@@ -13,35 +13,35 @@
       "alerted": false
     },
     "NVDA": {
-      "prev_close": 119.22,
-      "alerted": false
+      "prev_close": 123.28,
+      "alerted": true
     },
     "SMHN.DE": {
       "prev_close": 43.58,
       "alerted": true
     },
     "NBIS": {
-      "prev_close": 85.57,
+      "prev_close": 93.4,
       "alerted": true
     },
     "LITE": {
-      "prev_close": 585.28,
-      "alerted": true
-    },
-    "COHR": {
-      "prev_close": 251.19,
+      "prev_close": 630.44,
       "alerted": false
     },
-    "REKR": {
-      "prev_close": 0.1494,
+    "COHR": {
+      "prev_close": 258.85,
       "alerted": true
     },
+    "REKR": {
+      "prev_close": 0.1404,
+      "alerted": false
+    },
     "^GSPC": {
-      "prev_close": 6984.58,
+      "prev_close": 6974.08,
       "alerted": false
     },
     "^IXIC": {
-      "prev_close": 23106.428,
+      "prev_close": 23448.498,
       "alerted": false
     },
     "^GDAXI": {
@@ -49,27 +49,27 @@
       "alerted": false
     },
     "AAPL": {
-      "prev_close": 327.68,
+      "prev_close": 326.57,
       "alerted": false
     },
     "MSFT": {
-      "prev_close": 422.28,
+      "prev_close": 422.29,
       "alerted": false
     },
     "GOOGL": {
-      "prev_close": 262.57,
+      "prev_close": 266.0,
       "alerted": false
     },
     "AMZN": {
-      "prev_close": 250.87,
+      "prev_close": 250.29,
       "alerted": false
     },
     "META": {
-      "prev_close": 657.72,
+      "prev_close": 677.91,
       "alerted": false
     },
     "TSLA": {
-      "prev_close": 366.18,
+      "prev_close": 363.56,
       "alerted": false
     },
     "STR.VI": {
