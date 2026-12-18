@@ -1,83 +1,83 @@
 {
   "tickers": {
     "GC=F": {
-      "prev_close": 3734.6,
+      "prev_close": 3695.300048828125,
       "alerted": false
     },
     "BTC-USD": {
-      "prev_close": 44769.47,
+      "prev_close": 45780.890625,
       "alerted": false
     },
     "SOL-USD": {
-      "prev_close": 55.9912,
+      "prev_close": 57.72999954223633,
       "alerted": false
     },
     "NVDA": {
-      "prev_close": 123.28,
+      "prev_close": 124.8995,
       "alerted": true
     },
     "SMHN.DE": {
-      "prev_close": 43.58,
+      "prev_close": 43.68000030517578,
       "alerted": false
     },
     "NBIS": {
-      "prev_close": 93.4,
+      "prev_close": 93.8,
       "alerted": true
     },
     "LITE": {
-      "prev_close": 630.44,
+      "prev_close": 635.0,
       "alerted": true
     },
     "COHR": {
-      "prev_close": 258.98,
+      "prev_close": 261.5,
       "alerted": true
     },
     "REKR": {
-      "prev_close": 0.1404,
+      "prev_close": 0.14,
       "alerted": false
     },
     "^GSPC": {
-      "prev_close": 6974.08,
+      "prev_close": 6969.89990234375,
       "alerted": true
     },
     "^IXIC": {
-      "prev_close": 23448.498,
+      "prev_close": 23429.27734375,
       "alerted": true
     },
     "^GDAXI": {
-      "prev_close": 24823.37,
+      "prev_close": 24798.349609375,
       "alerted": false
     },
     "AAPL": {
-      "prev_close": 326.57,
+      "prev_close": 327.1588,
       "alerted": false
     },
     "MSFT": {
-      "prev_close": 422.29,
-      "alerted": true
+      "prev_close": 424.02,
+      "alerted": false
     },
     "GOOGL": {
-      "prev_close": 266.0,
+      "prev_close": 267.05,
       "alerted": true
     },
     "AMZN": {
-      "prev_close": 250.29,
+      "prev_close": 250.6249,
       "alerted": false
     },
     "META": {
-      "prev_close": 677.91,
+      "prev_close": 679.6677,
       "alerted": false
     },
     "TSLA": {
-      "prev_close": 363.56,
+      "prev_close": 365.45,
       "alerted": false
     },
     "STR.VI": {
-      "prev_close": 111.0,
+      "prev_close": 112.0,
       "alerted": false
     },
     "ALV.DE": {
-      "prev_close": 450.1,
+      "prev_close": 449.8500061035156,
       "alerted": false
     }
   }
