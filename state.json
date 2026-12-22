@@ -6,7 +6,7 @@
     },
     "BTC-USD": {
       "prev_close": 44983.715,
-      "alerted": false
+      "alerted": true
     },
     "SOL-USD": {
       "prev_close": 58.006542,
