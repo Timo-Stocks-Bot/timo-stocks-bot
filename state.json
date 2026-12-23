@@ -5,11 +5,11 @@
       "alerted": false
     },
     "BTC-USD": {
-      "prev_close": 44983.715,
-      "alerted": true
+      "prev_close": 47973.51,
+      "alerted": false
     },
     "SOL-USD": {
-      "prev_close": 58.006542,
+      "prev_close": 60.40651,
       "alerted": false
     },
     "NVDA": {
@@ -37,7 +37,7 @@
       "alerted": false
     },
     "^GSPC": {
-      "prev_close": 7349.16,
+      "prev_close": 7301.33,
       "alerted": false
     },
     "^IXIC": {
