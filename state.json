@@ -37,7 +37,7 @@
       "alerted": true
     },
     "^GSPC": {
-      "prev_close": 7318.07,
+      "prev_close": 7349.16,
       "alerted": false
     },
     "^IXIC": {
@@ -45,7 +45,7 @@
       "alerted": false
     },
     "^GDAXI": {
-      "prev_close": 25939.93,
+      "prev_close": 25787.0,
       "alerted": false
     },
     "AAPL": {
