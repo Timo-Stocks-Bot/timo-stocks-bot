@@ -34,7 +34,7 @@
     },
     "REKR": {
       "prev_close": 0.1245,
-      "alerted": false
+      "alerted": true
     },
     "^GSPC": {
       "prev_close": 7393.4,
