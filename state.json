@@ -5,79 +5,79 @@
       "alerted": false
     },
     "BTC-USD": {
-      "prev_close": 49947.94140625,
+      "prev_close": 49941.16,
       "alerted": false
     },
     "SOL-USD": {
-      "prev_close": 60.34000015258789,
+      "prev_close": 60.36486,
       "alerted": false
     },
     "NVDA": {
-      "prev_close": 135.98,
+      "prev_close": 136.67,
       "alerted": false
     },
     "SMHN.DE": {
-      "prev_close": 44.91999816894531,
+      "prev_close": 45.12,
       "alerted": false
     },
     "NBIS": {
-      "prev_close": 87.7134,
+      "prev_close": 88.2,
       "alerted": false
     },
     "LITE": {
-      "prev_close": 618.625,
+      "prev_close": 620.41,
       "alerted": false
     },
     "COHR": {
-      "prev_close": 243.39,
+      "prev_close": 244.52,
       "alerted": false
     },
     "REKR": {
-      "prev_close": 0.1175,
+      "prev_close": 0.1148,
       "alerted": false
     },
     "^GSPC": {
-      "prev_close": 7331.52001953125,
+      "prev_close": 7331.44,
       "alerted": false
     },
     "^IXIC": {
-      "prev_close": 24727.46875,
+      "prev_close": 24729.818,
       "alerted": false
     },
     "^GDAXI": {
-      "prev_close": 26513.58984375,
+      "prev_close": 26493.64,
       "alerted": false
     },
     "AAPL": {
-      "prev_close": 339.9,
+      "prev_close": 339.98,
       "alerted": false
     },
     "MSFT": {
-      "prev_close": 461.55,
+      "prev_close": 462.17,
       "alerted": false
     },
     "GOOGL": {
-      "prev_close": 282.0,
+      "prev_close": 282.05,
       "alerted": false
     },
     "AMZN": {
-      "prev_close": 271.9,
+      "prev_close": 271.84,
       "alerted": false
     },
     "META": {
-      "prev_close": 705.0137,
+      "prev_close": 705.19,
       "alerted": false
     },
     "TSLA": {
-      "prev_close": 386.8027,
+      "prev_close": 387.54,
       "alerted": false
     },
     "STR.VI": {
-      "prev_close": 116.4000015258789,
+      "prev_close": 116.2,
       "alerted": false
     },
     "ALV.DE": {
-      "prev_close": 485.79998779296875,
+      "prev_close": 485.5,
       "alerted": false
     }
   }
